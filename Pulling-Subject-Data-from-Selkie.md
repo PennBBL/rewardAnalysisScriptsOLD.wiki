@@ -60,13 +60,59 @@ Downloading and date-matching multiple procedures (in this case Franken summary 
 ###**Current Data Dictionary:** 
 Wolf Satterthwaite Repository - Data Dictionary as of 5/11/2016
 
-Item Level Procedures (Banshee Redcap Scales)
-1. dai
-2. bisbas
-3. staitrait
-4. wolftrait
-5. grit 
-6. panas
-7. rpas 
+* Item Level Procedures (Banshee Redcap Scales) 
+  * dai
+  * bisbas
+  * staitrait
+  * wolftrait
+  * grit
+  * panas
+  * rpas  
+  * rsas
+  * ses
+  * bdi
+  * ftnd
+  * post
+  * bai
+  * bss
+  * dospert1
+  * dospert2
+  * fet
+  * teps
+  * mdq
+  * sis
+  * pas
+  * qls
+  * qolabb
+  * cdss
+  * franken
+  * nsrs
+  * biss
+  * sans
+  * saps
+  * bprsv3
+  * bprsv4
+  * bdiold
+  * lotr
+  * swls
+  * rpasshort
+  * rsasshort
+  * postscanquestions
+  * asrm
+  * rfs
+  * exmottrait
+  * exmotstate
+  * hcl
+  * mfq
+  * ari
+  * postnodra
+  * frankenadol
+  * madrs
+  * primescreen
+  * panasc
+  * collateral
+
+
+
 
 
