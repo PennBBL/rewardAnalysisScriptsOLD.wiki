@@ -45,6 +45,8 @@ In order for the script to pull the most up-to-date item-level and summary score
 
 3. All CSVs that are output from the above script need to be correctly formatted and uploaded into the "Wolf Satterthwaite Repository" on the selkie. The output destination of the CSVs can be manually edited inside of the script itself.
 
+Step by Step Instructions on how to do this can be found here: https://github.com/PennBBL/rewardAnalysisScripts/wiki/Updating-Data-&-Records-in-Selkie
+
 ###**Example Call:** 
 
 Downloading and date-matching one procedure (in this case Franken summary scores)
