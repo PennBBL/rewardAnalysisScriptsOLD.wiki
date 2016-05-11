@@ -19,7 +19,7 @@ It has two main functions:
  * Allow for specification of the date-matched data based on NA ratio and date range
 
 ###**Usage:**
-`R --file=/import/monstrum/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R --slave --args "project name" "date range" "input csv" "output csv" NA ratio "procedure"`
+`R --file=/import/monstrum/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R --slave --args "project name" "date range" "input csv" "output csv" NA ratio "demographics" "procedure1" "procedure2" "procedure3" "procedure4"`
 
 1. **project name** -- name of project on redcap Selkie server
 2. **date range** -- maximum date range allowed between the date provided and the date of data being pulled in days 
@@ -49,9 +49,9 @@ In order for the script to pull the most up-to-date item-level and summary score
 
 Downloading and date-matching one procedure (in this case Franken summary scores)
 
-`/import/monstrum/Applications/R3.1.2/bin/R --file=/import/monstrum/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/adaldal/exmottrait_75.csv" "/import/monstrum/Users/adaldal/dwexmottrait_75.csv" .8 "demographics" "newfranksummary" `
+`R --file=/import/monstrum/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/adaldal/exmottrait_75.csv" "/import/monstrum/Users/adaldal/dwexmottrait_75.csv" .8 "demographics" "newfranksummary" `
 
 Downloading and date-matching multiple procedures (in this case Franken summary scores, diagnosis and medications)
 
-`/import/monstrum/Applications/R3.1.2/bin/R --file=/import/monstrum/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/adaldal/exmottrait_75.csv" "/import/monstrum/Users/adaldal/dwexmottrait_75.csv" .8 "demographics" "newfranksummary" "diagnosis" "medications" `
+`R --file=/import/monstrum/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/adaldal/exmottrait_75.csv" "/import/monstrum/Users/adaldal/dwexmottrait_75.csv" .8 "demographics" "newfranksummary" "diagnosis" "medications" `
 
