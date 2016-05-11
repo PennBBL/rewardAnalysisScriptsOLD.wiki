@@ -57,3 +57,11 @@ Downloading and date-matching multiple procedures (in this case Franken summary 
 
 `R --file=/import/monstrum/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/adaldal/exmottrait_75.csv" "/import/monstrum/Users/adaldal/dwexmottrait_75.csv" .8 "demographics" "newfranksummary" "diagnosis" "medications" `
 
+###**Current Data Dictionary:** 
+Wolf Satterthwaite Repository - Data Dictionary as of 5/11/2016
+
+Item Level Procedures (Banshee Redcap Scales)
+1. dai
+2. bisbas 
+
+
