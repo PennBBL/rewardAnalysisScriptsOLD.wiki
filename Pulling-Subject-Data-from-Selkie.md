@@ -62,4 +62,10 @@ Wolf Satterthwaite Repository - Data Dictionary as of 5/11/2016 titled "WolfSat_
 
 
 ###**Miscellaneous Notes:** 
-When using the NA ratio BE CAREFUL as it will occasionally exclude subject data and output NAs. For example, subjects with floor prt (missing reaction time variables) will get excluded at a .8 NA ratio because approx. 25% of their data is entered as “missing” NAs and therefore is excluded. In cases like this, will want to pull such procedures will a lower NA ratio allowing for more "missing" data. 
+• BE CAREFUL when using the NA ratio as it will occasionally exclude subject data and output NAs. For example, subjects with floor prt (missing reaction time variables) will get excluded at a .8 NA ratio because approx. 25% of their data is entered as “missing” NAs and therefore is excluded. In cases like this, will want to pull such procedures will a lower NA ratio allowing for more "missing" data. 
+
+• NAs are calculated based on columns in that specific procedure and DO NOT include participant_id or procedure columns but DO include NAflag columns and measure_complete columns.
+
+• If more than one procedure entry exists on the same date, it will output the one with fewest NAs.
+
+• BE CAREFUL when sharing/sending output CSVs as they contain dob variables (PHI).
