@@ -4,7 +4,7 @@ This script was created to be able to date-match clinical data (both item-level 
 
 ###**Requirements:**
 
-In order to run this script successfully the user must have access to the selkie redcap server and to the project titled "Wolf Satterthwaite Repository". They must request a token for the project and create a .redcap.cfg file in their user folder on monstrum which houses the token and the project name, allowing for API access to the project and the data housed within it.
+In order to run this script successfully the user must have access to the selkie redcap server and to the project titled "Wolf Satterthwaite Repository". They must request a token for the project and create a .redcap.cfg file in their user folder on monstrum which houses the token and the project name, allowing for API access to the project and the data housed within it. The path to the config file will read `/import/monstrum/Users/USERNAME_HERE/.redcap.cfg`
 
 Example of .redcap.cfg file:  
 project,token  
