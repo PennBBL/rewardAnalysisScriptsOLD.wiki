@@ -37,7 +37,7 @@ It has two main functions:
 _[Aylin: note that need to call this version of R for this to work, per @chadtj: can you add?]_
 _/import/monstrum/Applications/R3.2.3/bin/R_
 
-`R --file=/import/monstrum/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R --slave --args "project name" "date range" "input csv" "output csv" NA ratio "demographics" "procedure1" "procedure2" "procedure3" "procedure4"`
+`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "project name" "date range" "input csv" "output csv" NA ratio "demographics" "procedure1" "procedure2" "procedure3" "procedure4"`
 
 1. **project name** -- name of project on redcap Selkie server
 2. **date range** -- maximum date range allowed between the date provided and the date of data being pulled in days 
@@ -69,17 +69,14 @@ Step by Step Instructions on how to do this can be found here: https://github.co
 
 Downloading and date-matching one procedure (in this case Franken summary scores)
 
-`R --file=/import/monstrum/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/adaldal/exmottrait_75.csv" "/import/monstrum/Users/adaldal/dwexmottrait_75.csv" .8 "demographics" "newfranksummary" `
+`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/adaldal/exmottrait_75.csv" "/import/monstrum/Users/adaldal/dwexmottrait_75.csv" .8 "demographics" "newfranksummary" `
 
 Downloading and date-matching multiple procedures (in this case Franken summary scores, diagnosis and medications)
 
-`R --file=/import/monstrum/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/adaldal/exmottrait_75.csv" "/import/monstrum/Users/adaldal/dwexmottrait_75.csv" .8 "demographics" "newfranksummary" "diagnosis" "medications" `
+`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/adaldal/exmottrait_75.csv" "/import/monstrum/Users/adaldal/dwexmottrait_75.csv" .8 "demographics" "newfranksummary" "diagnosis" "medications" `
 
 ###**Current Data Dictionary:** 
 Wolf Satterthwaite Repository - Data Dictionary as of 5/11/2016 titled "WolfSat_ProjectDictionary_20160511.xlsx" can be found in the project repository. This excel contains all of the procedures found in the Wolf Satterthwaite Repository RedCap project.
-
-_[Aylin: I made a subfolder in that scripts directory where you can put the data dictionary for this:_
-_/import/monstrum/rewardCombined/scripts/redcapAggregate/dataDictionary]_
 
 ###**Miscellaneous Notes:** 
 • BE CAREFUL when using the NA ratio as it will occasionally exclude subject data and output NAs. For example, subjects with floor prt (missing reaction time variables) will get excluded at a .8 NA ratio because approx. 25% of their data is entered as “missing” NAs and therefore is excluded. In cases like this, will want to pull such procedures will a lower NA ratio allowing for more "missing" data. 
