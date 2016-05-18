@@ -16,7 +16,11 @@ To make this file, create a text file (with gedit or vi or emacs) and copy this 
 project,token  
 Wolf Satterthwaite Repository,[yourTokenFromRedcapHere]
 
-_[Aylin is there a way to check if this config file works / is setup correctly??]_
+_[Aylin: is there a way to check if this config file works / is setup correctly??]_
+
+_[Aylin: how do we check that the libraries and dependencies are installed correctly? May want to work with @chadtj on this one! I am getting this error and cannot proceed with your example]:_
+
+_/import/monstrum2/Applications/R3.2.0/lib64/R/bin/exec/R: error while loading shared libraries: libgfortran.so.1: cannot open shared object file: No such file or directory_
 
 ###**Script Overview (version 3.4):**
 
@@ -60,6 +64,10 @@ Step by Step Instructions on how to do this can be found here: https://github.co
 
 ###**Example Call:** 
 
+_[Aylin: I made an example directory-- can you put the CSVs necessary for these examples here?]: _
+_/import/monstrum/rewardCombined/scripts/redcapAggregate/examples_ 
+
+
 Downloading and date-matching one procedure (in this case Franken summary scores)
 
 `R --file=/import/monstrum/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/adaldal/exmottrait_75.csv" "/import/monstrum/Users/adaldal/dwexmottrait_75.csv" .8 "demographics" "newfranksummary" `
@@ -71,6 +79,8 @@ Downloading and date-matching multiple procedures (in this case Franken summary 
 ###**Current Data Dictionary:** 
 Wolf Satterthwaite Repository - Data Dictionary as of 5/11/2016 titled "WolfSat_ProjectDictionary_20160511.xlsx" can be found in the project repository. This excel contains all of the procedures found in the Wolf Satterthwaite Repository RedCap project.
 
+_[Aylin: I made a subfolder in that scripts directory where you can put the data dictionary for this:_
+_/import/monstrum/rewardCombined/scripts/redcapAggregate/dataDictionary]_
 
 ###**Miscellaneous Notes:** 
 • BE CAREFUL when using the NA ratio as it will occasionally exclude subject data and output NAs. For example, subjects with floor prt (missing reaction time variables) will get excluded at a .8 NA ratio because approx. 25% of their data is entered as “missing” NAs and therefore is excluded. In cases like this, will want to pull such procedures will a lower NA ratio allowing for more "missing" data. 
@@ -82,3 +92,4 @@ Wolf Satterthwaite Repository - Data Dictionary as of 5/11/2016 titled "WolfSat_
 • If more than one procedure entry exists on the same date, it will output the one with fewest NAs.
 
 • BE CAREFUL when sharing/sending output CSVs as they contain dob variables (PHI).
+
