@@ -15,7 +15,7 @@ Next, you need to make the config file: it should live here:
 To make this file, create a text file (with gedit or vi or emacs) and copy this into the .redcap.cfg file 
 
 project,token  
-Wolf Satterthwaite Repository,[YOUR_TOKEN_FROM_REDCAP_HERE]
+Wolf Satterthwaite Repository,[yourRedCapTokenHere]
 
 _[Aylin: is there a way to check if this config file works / is setup correctly??]_
 
