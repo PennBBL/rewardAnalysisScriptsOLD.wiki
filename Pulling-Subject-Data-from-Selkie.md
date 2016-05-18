@@ -12,14 +12,18 @@ Next, you need to make the config file: it should live here:
 
  `/import/monstrum/Users/[YOUR_USERNAME_HERE]/.redcap.cfg`
 
-To make this file, create a text file (with gedit or vi or emacs) and copy this into the .redcap.cfg file 
-
+To make this file, create a text file (with gedit or vi or emacs) and copy the following two lines into the file 
 project,token  
 Wolf Satterthwaite Repository,[yourRedCapTokenHere]
 
-_[Aylin: is there a way to check if this config file works / is setup correctly??]_
+Libraries & Dependencies & Packages Required for Script:
+-/import/monstrum/Applications/R3.2.3/bin/R (most current/updated version of R)
+-REDCapR (R package)
+-RCurl (R package)
+-bitops (R package)
+-httr (R package)
 
-_[Aylin: how do we check that the libraries and dependencies are installed correctly? May want to work with @chadtj on this one! I am getting this error and cannot proceed with your example]:_
+_[Aylin: is there a way to check if this config file works / is setup correctly??]_
 
 ###**Script Overview (version 3.4):**
 
