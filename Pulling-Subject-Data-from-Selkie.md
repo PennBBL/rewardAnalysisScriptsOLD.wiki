@@ -10,12 +10,12 @@ You must have a token for API access to the project.  To check if you have a tok
 
 Next, you need to make the config file: it should live here:
 
- `/import/monstrum/Users/USERNAME_HERE/.redcap.cfg`
+ `/import/monstrum/Users/[YOUR_USERNAME_HERE]/.redcap.cfg`
 
 To make this file, create a text file (with gedit or vi or emacs) and copy this into the .redcap.cfg file 
 
 project,token  
-Wolf Satterthwaite Repository,[yourTokenFromRedcapHere]
+Wolf Satterthwaite Repository,[YOUR_TOKEN_FROM_REDCAP_HERE]
 
 _[Aylin: is there a way to check if this config file works / is setup correctly??]_
 
@@ -62,10 +62,6 @@ In order for the script to pull the most up-to-date item-level and summary score
 Step by Step Instructions on how to do this can be found here: https://github.com/PennBBL/rewardAnalysisScripts/wiki/Updating-Data-&-Records-in-Selkie
 
 ###**Example Call:** 
-
-_[Aylin: I made an example directory-- can you put the CSVs necessary for these examples here?]: _
-_/import/monstrum/rewardCombined/scripts/redcapAggregate/examples_ 
-
 
 Downloading and date-matching one procedure (in this case Franken summary scores)
 
