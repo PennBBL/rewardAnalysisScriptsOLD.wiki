@@ -12,15 +12,14 @@ Next, you need to make the config file: it should live here:
 
  `/import/monstrum/Users/USERNAME_HERE/.redcap.cfg`
 
-To make this file, create a text file (with gedit or vi or emacs) and copy this into the file (.redcap.cfg)  
+To make this file, create a text file (with gedit or vi or emacs) and copy this into the .redcap.cfg file 
+
 project,token  
 Wolf Satterthwaite Repository,[yourTokenFromRedcapHere]
 
 _[Aylin: is there a way to check if this config file works / is setup correctly??]_
 
 _[Aylin: how do we check that the libraries and dependencies are installed correctly? May want to work with @chadtj on this one! I am getting this error and cannot proceed with your example]:_
-
-_/import/monstrum2/Applications/R3.2.0/lib64/R/bin/exec/R: error while loading shared libraries: libgfortran.so.1: cannot open shared object file: No such file or directory_
 
 ###**Script Overview (version 3.4):**
 
