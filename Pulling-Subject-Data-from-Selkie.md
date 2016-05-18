@@ -24,10 +24,7 @@ _/import/monstrum2/Applications/R3.2.0/lib64/R/bin/exec/R: error while loading s
 
 ###**Script Overview (version 3.4):**
 
-/import/monstrum2/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R
-
-_[Aylin can you PLEASE move this out of your home directory]_
-_[I put it here until working on CFN: /import/monstrum/rewardCombined/scripts/redcapAggregate]_
+/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R
 
 It has two main functions: 
  * Date-match clinical data collected across Wolf/Satterthwaite studies and match to a user-provided date
