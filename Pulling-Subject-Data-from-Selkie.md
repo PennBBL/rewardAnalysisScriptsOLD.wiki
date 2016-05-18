@@ -4,15 +4,26 @@ This script was created to be able to date-match clinical data (both item-level 
 
 ###**Requirements:**
 
-In order to run this script successfully the user must have access to the selkie redcap server and to the project titled "Wolf Satterthwaite Repository". They must request a token for the project and create a .redcap.cfg file in their user folder on monstrum which houses the token and the project name, allowing for API access to the project and the data housed within it. The path to the config file will read `/import/monstrum/Users/USERNAME_HERE/.redcap.cfg`
+In order to run this script successfully the user must have access to the selkie redcap server and to the project titled "Wolf Satterthwaite Repository". 
 
-Example of .redcap.cfg file:  
+You must have a token for API access to the project.  To check if you have a token, log into selike (https://selkie.uphs.upenn.edu/) and click on the "Wolf Satterthwaite Repository".   Scroll down or search for "API" on the right.  If you have a token it should indicate that here. If you already have the token, this string needs to be copied and placed in the .cfg file described below.   If you do not have a token, contact Scott or Kosha or Chad.   
+
+Next, you need to make the config file: it should live here:
+
+ `/import/monstrum/Users/USERNAME_HERE/.redcap.cfg`
+
+To make this file, create a text file (with gedit or vi or emacs) and copy this into the file (.redcap.cfg)  
 project,token  
-Wolf Satterthwaite Repository,******DAD9D4A4827D3C25123A073C30
+Wolf Satterthwaite Repository,[yourTokenFromRedcapHere]
+
+_[Aylin is there a way to check if this config file works / is setup correctly??]_
 
 ###**Script Overview (version 3.4):**
 
 /import/monstrum2/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R
+
+_[Aylin can you PLEASE move this out of your home directory]_
+_[I put it here until working on CFN: /import/monstrum/rewardCombined/scripts/redcapAggregate]_
 
 It has two main functions: 
  * Date-match clinical data collected across Wolf/Satterthwaite studies and match to a user-provided date
