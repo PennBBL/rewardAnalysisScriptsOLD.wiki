@@ -17,11 +17,11 @@ project,token
 Wolf Satterthwaite Repository,[yourRedCapTokenHere]
 
 Libraries & Dependencies & Packages Required for Script:
--/import/monstrum/Applications/R3.2.3/bin/R (most current/updated version of R)
--REDCapR (R package)
--RCurl (R package)
--bitops (R package)
--httr (R package)
+* /import/monstrum/Applications/R3.2.3/bin/R (most current/updated version of R)
+* REDCapR (R package)
+* RCurl (R package)
+* bitops (R package)
+* httr (R package)
 
 _[Aylin: is there a way to check if this config file works / is setup correctly??]_
 
