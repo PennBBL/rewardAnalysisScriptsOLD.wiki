@@ -39,13 +39,16 @@ _/import/monstrum/Applications/R3.2.3/bin/R_
 
 `R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "project name" "date range" "input csv" "output csv" NA ratio "demographics" "procedure1" "procedure2" "procedure3" "procedure4"`
 
+OR
+
+`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "project name" "date range" "input csv" "output csv" NA ratio "path to csv listing all procedures" 
+
 1. **project name** -- name of project on redcap Selkie server
 2. **date range** -- maximum date range allowed between the date provided and the date of data being pulled in days 
 3. **input csv** -- CSV with a column of bblids and column of dates (yyyymmdd format) with no headers
 4. **output csv** -- path and name of output CSV
 5. **NA ratio** -- ratio of data to NAs (ex. .8 allows for data with NAs composing 20% or less of total amount of cells associated with the procedure)
-6. **procedure** -- procedure that needs to be pulled from Selkie and date-matched 
-
+6. **procedure** -- procedure that needs to be pulled from Selkie and date-matched OR path to csv with all procedures 
 
 **NOTE:** You must **ALWAYS** specify "demographics" as a procedure to be pulled; failing to do so will result in error and no ouput
 
@@ -74,6 +77,10 @@ Downloading and date-matching one procedure (in this case Franken summary scores
 Downloading and date-matching multiple procedures (in this case Franken summary scores, diagnosis and medications)
 
 `R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/adaldal/exmottrait_75.csv" "/import/monstrum/Users/adaldal/dwexmottrait_75.csv" .8 "demographics" "newfranksummary" "diagnosis" "medications" `
+
+If date-matching numerous procedures a path to a csv file containing the names of the procedures can be substituted instead of typing each one out in quotes. Demographics must still be included as a procedure within this list.
+
+`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/adaldal/exmottrait_75.csv" "/import/monstrum/Users/adaldal/dwexmottrait_75.csv" .8 "/import/Users/adaldal/testmeasures.csv" `
 
 ###**Current Data Dictionary:** 
 Wolf Satterthwaite Repository - Data Dictionary as of 5/11/2016 titled "WolfSat_ProjectDictionary_20160511.xlsx" can be found in the project repository. This excel contains all of the procedures found in the Wolf Satterthwaite Repository RedCap project.
