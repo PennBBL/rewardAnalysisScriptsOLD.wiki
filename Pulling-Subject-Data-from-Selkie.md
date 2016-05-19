@@ -41,7 +41,7 @@ _/import/monstrum/Applications/R3.2.3/bin/R_
 
 OR
 
-`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "project name" "date range" "input csv" "output csv" NA ratio "path to csv listing all procedures" 
+`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "project name" "date range" "input csv" "output csv" NA ratio "path to csv listing all procedures"`
 
 1. **project name** -- name of project on redcap Selkie server
 2. **date range** -- maximum date range allowed between the date provided and the date of data being pulled in days 
