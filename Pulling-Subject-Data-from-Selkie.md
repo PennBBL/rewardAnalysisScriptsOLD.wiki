@@ -48,7 +48,8 @@ OR
 3. **input csv** -- CSV with a column of bblids and column of dates (yyyymmdd format) with no headers
 4. **output csv** -- path and name of output CSV
 5. **NA ratio** -- ratio of data to NAs (ex. .8 allows for data with NAs composing 20% or less of total amount of cells associated with the procedure)
-6. **procedure** -- procedure that needs to be pulled from Selkie and date-matched OR path to csv with all procedures 
+6. **procedure** -- procedure that needs to be pulled from Selkie and date-matched
+7. **procedure csv path** -- path to csv with all procedures requested; useful for pulling numerous procedures
 
 **NOTE:** You must **ALWAYS** specify "demographics" as a procedure to be pulled; failing to do so will result in error and no ouput
 
