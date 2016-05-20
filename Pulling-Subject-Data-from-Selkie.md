@@ -6,9 +6,9 @@ This script was created to be able to date-match clinical data (both item-level 
 
 In order to run this script successfully the user must have access to the selkie redcap server and to the project titled "Wolf Satterthwaite Repository". 
 
-You must have a token for API access to the project.  To check if you have a token, log into selike (https://selkie.uphs.upenn.edu/) and click on the "Wolf Satterthwaite Repository".   Scroll down or search for "API" on the left.  If you have a token it should indicate that here. If you already have the token, this string needs to be copied and placed in the .cfg file described below.   If you do not have a token, contact Scott or Kosha or Chad.   
+You must have a token for API access to the project.  To check if you have a token, log into selike (https://selkie.uphs.upenn.edu/) and click on the "Wolf Satterthwaite Repository".   Scroll down or search for "API" on the left.  If you have a token it should indicate that here. If you have the token, this string of numbers and letters needs to be copied and placed in the .cfg file described below. If you do not have a token, contact Scott, Kosha or Chad.   
 
-Next, you need to make the config file: it should live here:
+Next, you need to make the config file in your home directory:
 
  `/import/monstrum/Users/[YOUR_USERNAME_HERE]/.redcap.cfg`
 
