@@ -23,7 +23,7 @@ Libraries & Dependencies & Packages Required for Script:
 * bitops (R package)
 * httr (R package)
 
-_[Aylin: is there a way to check if this config file works / is setup correctly??]_
+To check if the config file is set up correctly, the user must try to run the script. The following error output "The REDCapR metadata export operation was not successful. The error message was: ERROR: You do not have permissions to use the API" in the terminal indicates that the config file was not set up correctly and does not match the specified format above.
 
 ###**Script Overview (version 3.4):**
 
