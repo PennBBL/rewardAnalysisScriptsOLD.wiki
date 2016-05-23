@@ -12,7 +12,7 @@ Next, you need to make the config file in your home directory:
 
  `/import/monstrum/Users/[YOUR_USERNAME_HERE]/.redcap.cfg`
 
-To make this file, create a text file (with gedit or vi or emacs) and copy the following two lines into the file 
+To make this file, create a text file (with gedit, vi or emacs) and copy the following two lines into the file 
 project,token  
 Wolf Satterthwaite Repository,[yourRedCapTokenHere]
 
