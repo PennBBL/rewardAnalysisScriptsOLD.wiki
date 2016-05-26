@@ -34,7 +34,7 @@ It has two main functions:
  * Allow for specification of the date-matched data based on NA ratio and date range
 
 ###**Usage:**
-_[note that need to call this version of R for this to work, per @chadtj: /import/monstrum/Applications/R3.2.3/bin/R]_
+_[note that need to call this version of R for this to work: /import/monstrum/Applications/R3.2.3/bin/R]_
 
 `R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "project name" "date range" "input csv" "output csv" NA ratio "demographics" "procedure1" "procedure2" "procedure3" "procedure4"`
 
