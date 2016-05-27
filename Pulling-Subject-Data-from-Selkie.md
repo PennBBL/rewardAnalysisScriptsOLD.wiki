@@ -83,7 +83,7 @@ If date-matching numerous procedures a path to a csv file containing the names o
 `R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/adaldal/exmottrait_75.csv" "/import/monstrum/Users/adaldal/dwexmottrait_75.csv" .8 "/import/Users/adaldal/testmeasures.csv" `
 
 ###**Current Data Dictionary:** 
-Wolf Satterthwaite Repository - Data Dictionary as of 5/11/2016 titled "WolfSat_ProjectDictionary_20160511.xlsx" can be found in the project repository. This excel contains all of the procedures found in the Wolf Satterthwaite Repository RedCap project.
+An excel that contains all of the current procedures in the Wolf Satterthwaite Repository redcap project titled "WolfSat_ProjectDictionary_20160511.xlsx" can be found in the project repository on this github page. A copy also lives in /import/monstrum/rewardCombined/scripts/redcapAggregate/dataDictionary. Examples of input csvs can be found at /import/monstrum/rewardCombined/scripts/redcapAggregate/examples
 
 ###**Miscellaneous Notes:** 
 • BE CAREFUL when using the NA ratio as it will occasionally exclude subject data and output NAs. For example, subjects with floor prt (missing reaction time variables) will get excluded at a .8 NA ratio because approx. 25% of their data is entered as “missing” NAs and therefore is excluded. In cases like this, will want to pull such procedures will a lower NA ratio allowing for more "missing" data. 
