@@ -82,6 +82,8 @@ If date-matching numerous procedures a path to a csv file containing the names o
 
 `R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/adaldal/exmottrait_75.csv" "/import/monstrum/Users/adaldal/dwexmottrait_75.csv" .8 "/import/Users/adaldal/testmeasures.csv" `
 
+A copy of this script is housed on CFN and can be run on the CFN server as well. It can be found at the following path: /data/joy/BBL/projects/rewardAnalysis/rewardAnalysisScripts/summaryScores/ and also has example input csvs and a test output csv.
+
 ###**Current Data Dictionary:** 
 An excel that contains all of the current procedures in the Wolf Satterthwaite Repository redcap project titled "WolfSat_ProjectDictionary_20160511.xlsx" can be found in the project repository on this github page. A copy also lives in /import/monstrum/rewardCombined/scripts/redcapAggregate/dataDictionary. Examples of input csvs can be found at /import/monstrum/rewardCombined/scripts/redcapAggregate/examples
 
