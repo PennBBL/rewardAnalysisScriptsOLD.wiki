@@ -15,13 +15,13 @@ Output has been consolidated into a powerpoint that houses all 153 plots and a c
 1. /import/monstrum/rewardCombined/summaryscores/
   * summaryscorePlots - 153 individual pdf plots for each measure 
   * summaryscoreScales - copies of scales for which summary scores are calculated
-  * SummaryScoreGraphs_20160608.ppt - powerpoint of individual plots and corr. matrix
+  * SummaryScoreGraphs_20160608.pptx - powerpoint of individual plots and corr. matrix
   * summaryscorebreakdown_20160513.docx - describes calculation, scoring and range
   * StudyTasks_ALL_summ_score_tracker_12-2-2015.xlsx - study tracker, notes which scales were from which studies
 
 2. /data/joy/BBL/studies/reward/summaryScores/
   * summaryscorePlots - 153 individual pdf plots for each measure
   * summaryscoreScales - copies of scales for which summary scores are calculated
-  * SummaryScoreGraphs_20160608.ppt - powerpoint of individual plots and corr. matrix
+  * SummaryScoreGraphs_20160608.pptx - powerpoint of individual plots and corr. matrix
   * summaryscorebreakdown_20160513.docx - describes calculation, scoring and range
   * StudyTasks_ALL_summ_score_tracker_12-2-2015.xlsx - study tracker, notes which scales were from which studies
