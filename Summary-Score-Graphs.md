@@ -10,4 +10,4 @@ After editing the sheets, run the graphing script called "summaryscore_graphs.R"
 2. creates a scatterplot illustrating the total number of observations based on the date associated with the summary score
 3. creates boxplots determined by diagnosis groups (described above)
 
-Output has been consolidated into a powerpoint that houses all 153 plots and also saved individually.
+Output has been consolidated into a powerpoint that houses all 153 plots and a correlation matrix that correlates all 153 summary score measures on the last slide of the power point. The plots and the correlation matrix are also saved individually and can be found at the following two paths:
