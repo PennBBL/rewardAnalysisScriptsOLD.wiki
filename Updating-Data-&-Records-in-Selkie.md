@@ -26,3 +26,10 @@ participant_id (must be in excel position A1), procedure, bblid, dovisit
 * The franken space script will convert all franken data from different sources (nsrs, franken, frankenadol) into common comparable values. After this is done, run the summaryscorecalcs script which will run on the item-level data in the monster project, calculating summary scores for item-level data that require it (ex. Franken, Sans/Saps/Bprsv4 etc.) and outputting each summary score as its own excel sheet saved with the current date in the users home directory.
 
 * These calculated summary scores are separate procedures that also exist in the larger project and should be uploaded in the same manner as item-level data for procedures that already exist, by making sure the variable names match those in the data dictionary and then importing the data. Updates are in real time so the next time the date-matching collapse script is run, the summary scored data you have added will be present
+
+**Additional Notes/Changes:**
+
+1. **MDQ (Mood Disorder Questionnaire) Summary Score:** TS requested that the score include only the 13 subitems in question 1, thereby having the possible range from 0-13 (instead of the previous 0-19, which included questions 2 and 3.
+
+2. **FET (Future Events Task) Summary Score:** The way the scale scoring was described in the original paper (which we implemented ), does not yield a good distribution, it looks like a clinical scale where most people get a zero and there is a long right tail.  Its  a little hard to find papers that use it, because the original paper didn’t give the scale a name, so it gets called by various things (e.g. Future Events Task, Future Events Questionnaire, probably other things) and it itself was adapted from an earlier longer scale with a similar name which some people use.  DW and TS to decide if they want to score it dimensionally the way the PANAS is scored, as an average certainty score for positive events, an average certainty score for negative events, and can consider averages and differences of these if desired.
+
