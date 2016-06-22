@@ -28,14 +28,14 @@
   * summaryscorebreakdown_20160513.docx - describes calculation, scoring and range
   * StudyTasks_ALL_summ_score_tracker_12-2-2015.xlsx - study tracker, notes which scales were from which studies
 
-****Miscellaneous Notes:
+**Miscellaneous Notes:**
 
 BOXPLOT using GGPLOT in R
 Tukey’s 5-number summary for each data subset, plotted as follows: 
-1. the sample minimum, defining the horizontal line at the bottom of each plot;
-2. the lower quartile, defining the lower limit of the box in each figure;
-3. the sample median, represented by the heavy line inside each box;
-4. the upper quartile, defining the upper limit of each box;
-5. the sample maximum, defining the horizontal line at the top of each plot.
-****Description: The upper and lower "hinges" correspond to the first and third quartiles (the 25th and 75th percentiles). The upper whisker extends from the hinge to the highest value that is within 1.5 * IQR of the hinge, where IQR is the inter-quartile range, or distance between the first and third quartiles. The lower whisker extends from the hinge to the lowest value within 1.5 * IQR of the hinge. Data beyond the end of the whiskers are outliers and plotted as points (as specified by Tukey).
+* 1. the sample minimum, defining the horizontal line at the bottom of each plot
+* 2. the lower quartile, defining the lower limit of the box in each figure
+* 3. the sample median, represented by the heavy line inside each box
+* 4. the upper quartile, defining the upper limit of each box
+* 5. the sample maximum, defining the horizontal line at the top of each plot
+**Description:** The upper and lower "hinges" correspond to the first and third quartiles (the 25th and 75th percentiles). The upper whisker extends from the hinge to the highest value that is within 1.5 * IQR of the hinge, where IQR is the inter-quartile range, or distance between the first and third quartiles. The lower whisker extends from the hinge to the lowest value within 1.5 * IQR of the hinge. Data beyond the end of the whiskers are outliers and plotted as points (as specified by Tukey).
 
