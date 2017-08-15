@@ -50,8 +50,16 @@ OR
 6. **procedure** -- procedure that needs to be pulled from Selkie and date-matched
 7. **procedure csv path** -- path to csv with all procedures requested; useful for pulling numerous procedures
 
-**NOTE:** You must **ALWAYS** specify "demographics" as a procedure to be pulled; failing to do so will result in error and no ouput
+**NOTE:** You must **ALWAYS** specify "demographics" as a procedure to be pulled; failing to do so will result in error and no output
 
+**Regarding NA Ratio:**
+• BE CAREFUL when using the NA ratio as it will occasionally exclude subject data and output NAs. For example, subjects with floor prt (missing reaction time variables) will get excluded at a .8 NA ratio because approx. 25% of their data is entered as “missing” NAs and therefore is excluded. In cases like this, will want to pull such procedures will a lower NA ratio allowing for more "missing" data. 
+
+• Conversely, some scales with essentially no data might still be considered to have data present due to certain variables. This was specifically seen with BDI where it will occasionally match to an entry with no data, because the entry is closer in date and has certain variables such as bdi_version and bdi_flag which will contain information and therefore not count as missing. In this case, use a more "liberal" NA ratio (ie. NA = 0.9), in order to capture all of the data.
+
+• NAs are calculated based on columns in that specific procedure and DO NOT include participant_id or procedure columns but DO include NAflag columns and measure_complete columns.
+
+• If more than one procedure entry exists on the same date, it will output the one with fewest NAs.
 This script sources /import/speedy/scripts/hopsonr/R_utilities/redcap_read_rdh.R in order to pull data from the redcap server in batches currently set at a size of 10,000 records per batch with a five second inter-batch delay.
 
 ###**Background Information:**
@@ -88,13 +96,4 @@ A copy of this script is housed on CFN and can be run on the CFN server as well.
 An excel that contains all of the current procedures in the Wolf Satterthwaite Repository redcap project titled "WolfSat_ProjectDictionary_20160511.xlsx" can be found in the project repository on this github page. A copy also lives in /import/monstrum/rewardCombined/scripts/redcapAggregate/dataDictionary. Examples of input csvs can be found at /import/monstrum/rewardCombined/scripts/redcapAggregate/examples
 
 ###**Miscellaneous Notes:** 
-• BE CAREFUL when using the NA ratio as it will occasionally exclude subject data and output NAs. For example, subjects with floor prt (missing reaction time variables) will get excluded at a .8 NA ratio because approx. 25% of their data is entered as “missing” NAs and therefore is excluded. In cases like this, will want to pull such procedures will a lower NA ratio allowing for more "missing" data. 
-
-• Conversely, some scales with essentially no data might still be considered to have data present due to certain variables. This was specifically seen with BDI where it will occasionally match to an entry with no data, because the entry is closer in date and has certain variables such as bdi_version and bdi_flag which will contain information and therefore not count as missing. In this case, it is important to try a more stringent threshold that would help to exclude such cases. Use NA ratio = 0.9.
-
-• NAs are calculated based on columns in that specific procedure and DO NOT include participant_id or procedure columns but DO include NAflag columns and measure_complete columns.
-
-• If more than one procedure entry exists on the same date, it will output the one with fewest NAs.
-
 • BE CAREFUL when sharing/sending output CSVs as they contain dob variables (PHI).
-
