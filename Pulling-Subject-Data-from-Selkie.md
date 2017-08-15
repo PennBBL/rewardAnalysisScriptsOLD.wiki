@@ -97,4 +97,5 @@ A copy of this script is housed on CFN and can be run on the CFN server as well.
 An excel that contains all of the current procedures in the Wolf Satterthwaite Repository redcap project titled "WolfSat_ProjectDictionary_20160511.xlsx" can be found in the project repository on this github page. A copy also lives in /import/monstrum/rewardCombined/scripts/redcapAggregate/dataDictionary. Examples of input csvs can be found at /import/monstrum/rewardCombined/scripts/redcapAggregate/examples
 
 ###**Miscellaneous Notes:** 
+
 • BE CAREFUL when sharing/sending output CSVs as they contain dob variables (PHI).
