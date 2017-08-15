@@ -90,7 +90,7 @@ An excel that contains all of the current procedures in the Wolf Satterthwaite R
 ###**Miscellaneous Notes:** 
 • BE CAREFUL when using the NA ratio as it will occasionally exclude subject data and output NAs. For example, subjects with floor prt (missing reaction time variables) will get excluded at a .8 NA ratio because approx. 25% of their data is entered as “missing” NAs and therefore is excluded. In cases like this, will want to pull such procedures will a lower NA ratio allowing for more "missing" data. 
 
-• Conversely, some scales with essentially no data might still be considered to have data present due to certain variables. This was specifically seen with BDI where it will occasionally match to an entry with no data, because the entry is closer in date and has certain variables such as bdi_version and bdi_flag which will contain information and therefore not count as missing. In this case, it is important to try a more stringent threshold that would help to exclude such cases.
+• Conversely, some scales with essentially no data might still be considered to have data present due to certain variables. This was specifically seen with BDI where it will occasionally match to an entry with no data, because the entry is closer in date and has certain variables such as bdi_version and bdi_flag which will contain information and therefore not count as missing. In this case, it is important to try a more stringent threshold that would help to exclude such cases. Use NA ratio = 0.9.
 
 • NAs are calculated based on columns in that specific procedure and DO NOT include participant_id or procedure columns but DO include NAflag columns and measure_complete columns.
 
