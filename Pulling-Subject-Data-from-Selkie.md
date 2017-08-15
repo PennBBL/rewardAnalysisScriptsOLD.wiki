@@ -52,7 +52,8 @@ OR
 
 **NOTE:** You must **ALWAYS** specify "demographics" as a procedure to be pulled; failing to do so will result in error and no output
 
-**Regarding NA Ratio:**
+**NOTES: Regarding NA Ratio**
+
 • BE CAREFUL when using the NA ratio as it will occasionally exclude subject data and output NAs. For example, subjects with floor prt (missing reaction time variables) will get excluded at a .8 NA ratio because approx. 25% of their data is entered as “missing” NAs and therefore is excluded. In cases like this, will want to pull such procedures will a lower NA ratio allowing for more "missing" data. 
 
 • Conversely, some scales with essentially no data might still be considered to have data present due to certain variables. This was specifically seen with BDI where it will occasionally match to an entry with no data, because the entry is closer in date and has certain variables such as bdi_version and bdi_flag which will contain information and therefore not count as missing. In this case, use a more "liberal" NA ratio (ie. NA = 0.9), in order to capture all of the data.
