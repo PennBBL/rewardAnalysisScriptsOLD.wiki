@@ -27,7 +27,7 @@ To check if the config file is set up correctly, the user must try to run the sc
 
 ###**Script Overview (version 3.4):**
 
-/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R
+/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4dw.R
 
 It has two main functions: 
  * Date-match clinical data collected across Wolf/Satterthwaite studies and match to a user-provided date
@@ -36,11 +36,11 @@ It has two main functions:
 ###**Usage:**
 _[note that need to call this version of R for this to work: /import/monstrum/Applications/R3.2.3/bin/R]_
 
-`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "project name" "date range" "input csv" "output csv" NA ratio "demographics" "procedure1" "procedure2" "procedure3" "procedure4"`
+`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4dw.R --slave --args "project name" "date range" "input csv" "output csv" NA ratio "demographics" "procedure1" "procedure2" "procedure3" "procedure4"`
 
 OR
 
-`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "project name" "date range" "input csv" "output csv" NA ratio "path to csv listing all procedures"`
+`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4dw.R --slave --args "project name" "date range" "input csv" "output csv" NA ratio "path to csv listing all procedures"`
 
 1. **project name** -- name of project on redcap Selkie server
 2. **date range** -- maximum date range allowed between the date provided and the date of data being pulled in days 
@@ -81,15 +81,15 @@ Step by Step Instructions on how to do this can be found here: https://github.co
 
 Downloading and date-matching one procedure (in this case Franken summary scores)
 
-`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/[YOUR_USERNAME_HERE]/exmottrait_75.csv" "/import/monstrum/Users/[YOUR_USERNAME_HERE]/dwexmottrait_75.csv" .8 "demographics" "newfranksummary" `
+`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4dw.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/[YOUR_USERNAME_HERE]/exmottrait_75.csv" "/import/monstrum/Users/[YOUR_USERNAME_HERE]/dwexmottrait_75.csv" .8 "demographics" "newfranksummary" `
 
 Downloading and date-matching multiple procedures (in this case Franken summary scores, diagnosis and medications)
 
-`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/[YOUR_USERNAME_HERE]/exmottrait_75.csv" "/import/monstrum/Users/[YOUR_USERNAME_HERE]/dwexmottrait_75.csv" .8 "demographics" "newfranksummary" "diagnosis" "medications" `
+`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4dw.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/[YOUR_USERNAME_HERE]/exmottrait_75.csv" "/import/monstrum/Users/[YOUR_USERNAME_HERE]/dwexmottrait_75.csv" .8 "demographics" "newfranksummary" "diagnosis" "medications" `
 
 If date-matching numerous procedures a path to a csv file containing the names of the procedures can be substituted instead of typing each one out in quotes. Demographics must still be included as a procedure within this list.
 
-`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/[YOUR_USERNAME_HERE]/exmottrait_75.csv" "/import/monstrum/Users/[YOUR_USERNAME_HERE]/dwexmottrait_75.csv" .8 "/import/Users/[YOUR_USERNAME_HERE]/testmeasures.csv" `
+`R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4dw.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/[YOUR_USERNAME_HERE]/exmottrait_75.csv" "/import/monstrum/Users/[YOUR_USERNAME_HERE]/dwexmottrait_75.csv" .8 "/import/Users/[YOUR_USERNAME_HERE]/testmeasures.csv" `
 
 A copy of this script is housed on CFN and can be run on the CFN server as well. It can be found at the following path: /data/joy/BBL/projects/rewardAnalysis/rewardAnalysisScripts/summaryScores/ and also has example input csvs and a test output csv.
 
